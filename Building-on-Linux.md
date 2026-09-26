@@ -1,5 +1,3 @@
-## Building on Linux
-
 Tested on Ubuntu 24.04 (x86-64). You need a Vulkan driver: Mesa's, which most
 distributions install by default, or NVIDIA's.
 
