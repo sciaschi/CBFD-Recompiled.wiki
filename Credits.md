@@ -1,5 +1,7 @@
 - The [Conker's Bad Fur Day decompilation](https://github.com/mkst/conker) project,
   whose work this is built on.
+- The macOS port, and support for ROM hacks, by
+  [nitrostemp](https://github.com/nitrostemp).
 - [N64Recomp](https://github.com/N64Recomp/N64Recomp),
   [N64ModernRuntime](https://github.com/N64Recomp/N64ModernRuntime) and
   [RecompFrontend](https://github.com/N64Recomp/RecompFrontend) by Wiseguy and
