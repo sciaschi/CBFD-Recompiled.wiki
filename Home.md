@@ -57,3 +57,11 @@ The game is playable, and has been played through to the end. Known issues:
 If the game crashes on Windows, a report is written to `crash.log` next to the
 executable and shown in a message box. On Linux and macOS, the crash report is printed
 to the terminal. Please include it when reporting a problem.
+
+## What you need to build it
+
+- The **US** ROM of Conker's Bad Fur Day in big-endian `.z64` format, with
+  SHA-1 `4cbadd3c4e0729dec46af64ad018050eada4f47a`. It is never committed: the
+  build extracts what it needs from your copy.
+- A folder path without an apostrophe (`'`) to clone into. Some of RT64's build
+  steps break on one.
